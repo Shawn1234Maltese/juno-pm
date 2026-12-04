@@ -1,5 +1,5 @@
 # Three Pillars:
-# #synthesizing scattered signals into insight - seems like most value out of AI
+## synthesizing scattered signals into insight - seems like most value out of AI
   Varied communication channels
   Various authors and styles
   Can be automated
