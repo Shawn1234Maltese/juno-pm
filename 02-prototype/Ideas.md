@@ -16,6 +16,7 @@
   - Daily AM Slack message or email with highlights and clickable link to a dashboard
   - Dashboard shows defined areas of product and types of user requests collated from various sources
   - Two primary things are called out - top 3 request areas and fastest change area
+      - design should have graphical representations like pie charts, heat maps, word clouds, etc
   - User is PM or marketing manager
   - incorporates feedback from multiple sources
       - email
