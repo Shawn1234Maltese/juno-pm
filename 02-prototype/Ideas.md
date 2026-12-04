@@ -1,14 +1,14 @@
-Three Pillars:
-synthesizing scattered signals into insight - seems like most value out of AI
+#Three Pillars:
+##synthesizing scattered signals into insight - seems like most value out of AI
   Varied communication channels
   Various authors and styles
   Can be automated
   
-drafting the specs that unblock delivery - possibly good for refining ideas
+##drafting the specs that unblock delivery - possibly good for refining ideas
   saves a lot of time as requirements writing can be time-consuming
   can't you just write a skill for this?
 
-prioritizing the risks that most deserve attention - good as an objective arbiter
+##prioritizing the risks that most deserve attention - good as an objective arbiter
   risks can be subjective
   if not subjective, then AI is great for doing calculations
   
