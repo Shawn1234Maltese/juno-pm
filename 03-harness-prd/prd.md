@@ -1,3 +1,5 @@
+<!-- This PRD was enhanced with Lovable and uploaded directly into GitHub from Lovable -->
+
 # AI PRD · Juno
 
 ## Problem & user
