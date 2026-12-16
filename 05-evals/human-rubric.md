@@ -5,7 +5,7 @@
 ## What graders score
 
 - **What you’re scoring:** REASONING DRIFT:  The agent begins to include feedback that is not actionable or outside the scope of the product
-- **Value proposition:** The goal of the dashboard is to quickly summarize large amounts of freeform feedback into insights which can lead to actionable product improvements
+- **Value proposition:** The goal of the dashboard is to quickly summarize large amounts of freeform feedback into insights which can lead to actionable product improvements 
 
 ## Dimensions
 
