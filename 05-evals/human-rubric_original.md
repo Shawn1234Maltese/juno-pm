@@ -1,6 +1,6 @@
 # Human Evaluation Rubric · Juno
 
-> Module 5 · Write the Rubric That Scores AI Output. Made with the Module 5 Lab Guide. Paste the guide's markdown over this file.
+> Module 5 · Write the Rubric That Scores AI Output. Made with the Module 5 Lab Guide. Paste the guide's markdown over this file. 
 
 ## What graders score
 
