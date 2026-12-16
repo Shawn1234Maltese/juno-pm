@@ -3,7 +3,7 @@
 
 # AI PRD · Juno (v3, agent-ready)
 
-## Problem & user
+## Problem & user 
 
 RocketShip product managers make roadmap calls on customer feedback that is spread across four places: Slack, the support inbox, the public help board, and Jira support tickets. Nobody reads all of it, so requests get counted twice or missed, and the loudest channel wins. Juno reads every new piece of feedback on a schedule, groups it by feature or capability, and updates one web dashboard that shows what customers are asking for, how often, and whether it is rising or falling. The user is the PM who owns a product area. Their manager and the support leads read the dashboard too.
 
