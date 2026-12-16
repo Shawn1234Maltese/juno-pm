@@ -1,4 +1,4 @@
-# Agent Control Panel · Juno
+# Agent Control Panel · Juno 
 
 > Module 4 · Decide When an Agent Acts on Its Own. Made with the Module 4 Lab Guide. Paste the guide's markdown over this file.
 
