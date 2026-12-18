@@ -74,5 +74,5 @@ Earlier implementation checks included browser inspection and automated tests fo
 The requested three dashboard sections are complete. The bottom sections were initially reserved as empty space and have since been filled at your request. No live data refresh, user accounts, or database has been added, and the app has not yet been published. This summary does not change the dashboard.
 
 
-![Juno dashboard Example](https://github.com/Shawn1234Maltese/juno-pm/02-prototype/Juno-Dashboard-Prototype-Image.png)
+
 ![Juno dashboard](Juno-Dashboard-Prototype-Image.png)
