@@ -4,7 +4,7 @@
 
 ## Prototype link
 
-_The public share URL from your build tool._
+![Juno dashboard](Juno-Dashboard-Prototype-Image.png)
 
 _____
 
