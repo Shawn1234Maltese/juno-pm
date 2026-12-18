@@ -5,7 +5,7 @@
 ## Prototype link
 
 ![Juno dashboard](Juno-Dashboard-Prototype-Image.png)
-
+Juno-Dashboard-Prototype-Image.png
 _____
 
 ## What it demonstrates
