@@ -10,6 +10,6 @@ _____
 
 ## What it demonstrates
 
-_The prototype shows that feedback content can be presented in a automatically generated dashboard that highlights issues and concerns in a quickly digestible manner.  The PM can glance at the dashboard to understand where issues are arising and what concerns or enhancements require the most attention._ 
+_The prototype shows that feedback content can be presented in an automatically generated dashboard that highlights issues and concerns in a quickly digestible manner.  The PM can glance at the dashboard to understand where issues are arising and what concerns or enhancements require the most attention._ 
 
 _____
