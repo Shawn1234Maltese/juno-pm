@@ -72,3 +72,6 @@ This is an increase of **2 reports (+100%)**. The section includes comparison ba
 Earlier implementation checks included browser inspection and automated tests for component-to-zone mapping, counting, ranking, and trend-window calculations. The SUV drawing was refined to remove stray lines and improve front/rear clarity.
 
 The requested three dashboard sections are complete. The bottom sections were initially reserved as empty space and have since been filled at your request. No live data refresh, user accounts, or database has been added, and the app has not yet been published. This summary does not change the dashboard.
+
+
+![Juno dashboard](https://example.com/dashboard.png)
